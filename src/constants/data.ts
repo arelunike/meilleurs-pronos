@@ -7,7 +7,7 @@ export const COUPON_DATA: CouponData = {
   gain: 24607670.34,
   date: "09/12/2026",
   image_url: "/assets/coupon_jour.webp",
-  whatsapp_link: "https://whatsapp.com/channel/0029Vb7vQ3XId7nQtND3Vu3I",
+  whatsapp_link: "https://whatsapp.com/channel/0029VbBQO9YFi8xh4alTcn1e",
 };
 //Analyse Fiable R700 : https://whatsapp.com/channel/0029VbBQO9YFi8xh4alTcn1e
 export const WONNING_COUPONS: WinningCoupon[] = [
