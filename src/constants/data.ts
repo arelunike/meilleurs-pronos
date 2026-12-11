@@ -2,10 +2,10 @@ import { CouponData, WinningCoupon } from "@/types/dataTypes";
 
 export const COUPON_DATA: CouponData = {
   id: 1,
-  odds: 1118.53,
-  stake: 22000,
-  gain: 24607670.34,
-  date: "09/12/2026",
+  odds: 1211.164,
+  stake: 30000,
+  gain: 36334930.8,
+  date: "19/12/2026",
   image_url: "/assets/coupon_jour.webp",
   whatsapp_link: "https://whatsapp.com/channel/0029VbBQO9YFi8xh4alTcn1e",
 };
