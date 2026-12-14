@@ -42,11 +42,11 @@ export default function Hero() {
       {/* Titre principal */}
       <h1 className="hero-title">
         Récupère le coupon <br />
-        <span>du jour</span>
+        <span>gratuit</span>
       </h1>
 
       <p className="hero-subtitle">
-        Coupon analysé • <strong>Cote élevée</strong> • Disponible uniquement dans notre groupe WhatsApp
+        Coupon analysé par nos experts • <strong>Grosse cote</strong> • A ne surtout pas rater
       </p>
 
       {/* Design du Ticket */}
