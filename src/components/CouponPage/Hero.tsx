@@ -24,7 +24,7 @@ export default function Hero() {
       {/* Logo */}
       <div className="hero-logo">
         <Image 
-          src="/abelo.webp" 
+          src="/logo.webp" 
           alt="Logo BestPronos" 
           width={160} 
           height={160} 
@@ -36,7 +36,7 @@ export default function Hero() {
       {/* Badge VIP */}
       <div className="hero-badge">
         <span className="dot"></span>
-        Coupon VIP disponible aujourd'hui
+        Coupon VIP disponible immédiatement
       </div>
 
       {/* Titre principal */}
@@ -46,7 +46,7 @@ export default function Hero() {
       </h1>
 
       <p className="hero-subtitle">
-        Coupon analysé par nos experts • <strong>Grosse cote</strong> • A ne surtout pas rater
+        Coupon analysé • <strong>Grosse cote</strong> • A ne surtout pas rater
       </p>
 
       {/* Design du Ticket */}
