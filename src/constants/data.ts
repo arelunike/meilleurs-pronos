@@ -7,10 +7,11 @@ export const COUPON_DATA: CouponData = {
   gain: 36334930.8,
   date: "19/12/2026",
   image_url: "/assets/coupon_jour.webp",
-  whatsapp_link: "https://whatsapp.com/channel/0029VbBQO9YFi8xh4alTcn1e",
+  whatsapp_link: "https://whatsapp.com/channel/0029Vb7vQ3XId7nQtND3Vu3I",
 };
 //Analyse Fiable R700 : https://whatsapp.com/channel/0029VbBQO9YFi8xh4alTcn1e
 // MAXO : https://whatsapp.com/channel/0029Vb9hGHIFMqraeH9xsS0d
+// AREL1 : https://whatsapp.com/channel/0029Vb7vQ3XId7nQtND3Vu3I
 export const WONNING_COUPONS: WinningCoupon[] = [
   {
     id: 0,
