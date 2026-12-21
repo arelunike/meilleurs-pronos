@@ -2,12 +2,12 @@ import { CouponData, WinningCoupon } from "@/types/dataTypes";
 
 export const COUPON_DATA: CouponData = {
   id: 1,
-  odds: 1211.164,
-  stake: 30000,
-  gain: 36334930.8,
-  date: "19/12/2026",
+  odds: 1198.937,
+  stake: 20000,
+  gain: 23978756.72,
+  date: "02/01/2027",
   image_url: "/assets/coupon_jour.webp",
-  whatsapp_link: "https://whatsapp.com/channel/0029VbBQO9YFi8xh4alTcn1e",
+  whatsapp_link: "https://whatsapp.com/channel/0029Vb7vQ3XId7nQtND3Vu3I",
 };
 //Analyse Fiable R700 : https://whatsapp.com/channel/0029VbBQO9YFi8xh4alTcn1e
 // MAXO : https://whatsapp.com/channel/0029Vb9hGHIFMqraeH9xsS0d
